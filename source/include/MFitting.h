@@ -1,0 +1,23 @@
+#ifndef __MFitting_Headers__
+#define __MFitting_Headers__
+#include <MFitting/MReadSample.h>
+#include <MFitting/MReadSignal.h>
+#include <MFitting/MReadSignalON.h>
+#include <MFitting/MReadTickerState.h>
+#include <MFitting/MFitter.h>
+#include <MFitting/MFitNonLinMod.h>
+#include <MFitting/MFitISLE.h>
+#include <MFitting/MFitVariance.h>
+#include <MFitting/MPseudoTradeAuction.h>
+#include <MFitting/MAnalyze.h>
+#include <MFitting/MPseudoTradePrep.h>
+#include <MFitting/MPseudoTrade.h>
+#include <MFitting/MPseudoTradeRestore.h>
+#include <MFitting/MPseudoTradePred.h>
+#include <MFitting/MPseudoTradeProfile.h>
+#include <MFitting/MPseudoTradeAdapt.h>
+#include <MFitting/MPseudoTradeAdaptVol.h>
+#include <MFitting/MPseudoTradeMM.h>
+#include <MFitting/MWriteTree.h>
+#include <MFitting/TickerPosition.h>
+#endif
